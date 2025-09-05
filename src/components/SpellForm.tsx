@@ -4,7 +4,7 @@ import { useState } from 'react';
 import styles from './SpellForm.module.css';
 
 export default function SpellForm() {
-  const { spell, setSpell } = useState();
+  const [spell, setSpell] = useState<string>('');
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -12,9 +12,11 @@ export default function SpellForm() {
   }
   return (
     <form onSubmit={handleSubmit} className={styles.form}>
-      <label htmlFor="spell" className={styles.label}>Enter a spell:</label>
+      <label htmlFor="spell" className={styles.label}>
+        Enter a spell:
+      </label>
       <input
-      className={styles.input}
+        className={styles.input}
         type="text"
         id="spell"
         value={spell}
