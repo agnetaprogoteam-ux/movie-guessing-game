@@ -1,0 +1,8 @@
+Concept:
+Show a blurred movie poster. User types their guess. Each wrong guess makes the image clearer.
+
+
+Iteration 1:
+show image
+accept user input
+mark answer right or wrong
